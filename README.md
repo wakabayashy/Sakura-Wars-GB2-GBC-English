@@ -30,3 +30,11 @@ The project is nearing completion. Further information will be shared as finaliz
 ## Disclaimer
 
 This is an unofficial fan translation project. No original game ROMs or copyrighted assets are distributed. Please use your own legally obtained copy.
+
+## First Look - December 2026
+
+<!-- december-2026-preview -->
+
+![English logo design preview (not yet integrated in-game)](screenshots/09_Sakura_Wars_GB2_Logo_Preview.png)
+
+*English logo design preview (not yet integrated in-game)*
