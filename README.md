@@ -40,6 +40,7 @@ Apply the IPS patch to your own matching, clean original Japanese ROM using a co
 
 ## Community
 
+- [RetroGameTalk release thread — English RC1](https://retrogametalk.com/threads/release-sakura-wars-gb2-gbc-english-rc1.81201/)
 - [All my translation projects](https://github.com/wakabayashy/wakabayashy)
 - [RetroGameTalk project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
 - Discord: https://discord.gg/qf33SZmpn
