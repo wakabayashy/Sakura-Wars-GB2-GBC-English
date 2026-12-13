@@ -1,47 +1,57 @@
-# Sakura Wars GB2: Mission Thunderbolt — Game Boy Color English Translation
+# Sakura Wars GB2: Mission Thunderbolt — Game Boy Color (GBC) English Translation
 
-> **Status: English translation complete — Private Beta Testing.**
+> **Public Release — RC1 (internal build V101 RC2)** (December 13, 2026)
 
-An English localization project for **Sakura Wars GB2: Mission Thunderbolt** on Game Boy Color.
+An independent, unofficial English localization by wakabayashy.
 
-The English translation is complete, and the first private Beta candidate (V101 RC2) is ready for testing. The game has not yet been fully tested from beginning to end. I am looking for testers to identify remaining translation, graphical, gameplay and technical issues before a public release.
+## Download
 
-## Current Status
+[Download English RC1](https://github.com/wakabayashy/Sakura-Wars-GB2-GBC-English/releases/tag/v1.0-rc1)
 
-- **Platform:** Nintendo Game Boy Color
-- **Project:** English translation and editing
-- **Current status:** Translation complete
-- **Private Beta build:** V101 RC2
-- **Patch format:** IPS
-- **Beta testing:** Private, available on request through Discord
-- **Public release:** Not yet available; no release date announced
+## Translation scope
 
-## Private Beta Access and Bug Reports
+English title screen, story dialogue, LIPS choices, mission selection, menus, Koubu customization, inventory, battle screens and system text.
 
-Please contact me through Discord to request access to the private Beta. The IPS patch is distributed privately to approved testers only; it is not publicly available on GitHub.
+## Testing and feedback
 
-Please report untranslated text, translation mistakes, text overflow, graphical issues, crashes, progression blockers or other gameplay problems. Include screenshots, the relevant mission or dialogue, steps to reproduce the issue and the hardware or emulator used whenever possible.
+ChatGPT-controlled emulator testing was performed during development. The project author reports reaching the credits with the RC1 development build. This public RC uses the available V101 RC2 IPS. Its structure has been checked; a fresh complete run of the exact published IPS has not been independently reproduced here.
 
-I am ready to investigate reported issues and make the necessary corrections before the public release.
+All playthrough testing to date has been performed by ChatGPT using emulation. No human player has completed a full playthrough yet. Player reports, natural full playthroughs and real-hardware testing are particularly welcome. I will investigate reported issues and make corrections as needed.
 
-## Community and Project Links
+## Installation and verification
+
+Apply the IPS patch to your own matching, clean original Japanese ROM using a compatible patcher. Save the English output separately. Do not patch an earlier translated ROM. The IPS binary is unchanged from V101 RC2; RC1 is the public release label.
+
+- Source: Matching clean Japanese ROM; source checksum unavailable
+- Expected output: Expected target checksum unavailable
+- ZIP: `Sakura_Wars_GB2_English_RC1_V101.zip`
+- ZIP SHA-256: `c3e127adf98e90924081f79bb8aeb2bf490b92fe6c4936de59e8c45cce80c0e5`
+- IPS SHA-256: `fa35828d13a03dc2a2b1ef8461c30b270d05f5a023db6d4a8ba7dacd6e859768`
+- IPS structural check: 47,663 records, no overlapping or truncated records.
+
+## In-game screenshots
+
+![01 Title Screen](screenshots/rc1/01_Title_Screen.png)
+![04 Ogami Dialogue](screenshots/rc1/04_Ogami_Dialogue.png)
+![06 LIPS Sakura](screenshots/rc1/06_LIPS_Sakura.png)
+![08 Mission Select](screenshots/rc1/08_Mission_Select.png)
+![09 Customize Koubu](screenshots/rc1/09_Customize_Koubu.png)
+![14 Special Attack](screenshots/rc1/14_Special_Attack.png)
+
+## Community
 
 - [All my translation projects](https://github.com/wakabayashy/wakabayashy)
 - [RetroGameTalk project overview](https://retrogametalk.com/threads/project-status-update-wakabayashy-all-my-projects-overview-november-2026.75310/)
-- **Discord:** https://discord.gg/qf33SZmpn
+- Discord: https://discord.gg/qf33SZmpn
 
 ## Credits
 
 **Project, translation, editing and integration:** wakabayashy
 
-## Disclaimer
+This is an unofficial fan translation. AI assistance was used in development, editing and emulator testing. Only patches and documentation are distributed. Please use your own legally obtained game. All original game rights belong to their respective owners.
 
-This is an unofficial fan translation project. No original game ROMs or copyrighted assets are distributed. Please use your own legally obtained copy.
+## Historical logo preview
 
-## Early Logo Preview — December 2026
+![Early logo design preview](screenshots/09_Sakura_Wars_GB2_Logo_Preview.png)
 
-<!-- december-2026-preview -->
-
-![English logo design preview (not yet integrated in-game)](screenshots/09_Sakura_Wars_GB2_Logo_Preview.png)
-
-*Historical design preview. The current English build now has a localized title screen, menus, dialogue, LIPS choices, mission selection, equipment customization, storage and battle screens.*
+Historical design preview retained for reference.
